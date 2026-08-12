@@ -26,7 +26,7 @@ How I would run a portfolio of strategic technology partnerships: pipeline by li
 
 [<img src="assets/partnerships.png" width="720" alt="Deal economics modeler">](https://daynalee.github.io/partnerships/)
 
-### Client Partner Copilot
+### Dayna's Dashboard
 The first-pass account analysis a Client Partner does every week, automated: executive summaries, out and underperformer flags, meeting prep, and client-ready recommendations, all derived from campaign data by explicit rules rather than a model guessing.
 
 [**Open the demo**](https://daynalee.github.io/client-partner/) · [Repo](https://github.com/daynalee/client-partner) · React, TypeScript, Recharts
