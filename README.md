@@ -1,10 +1,10 @@
 # Dayna Lee
 
-**Client Partner at Unity.** Five years growing enterprise accounts across Uber, Unity, and healthcare, currently managing ~$120M in annualized ad monetization. I sell and support ad tech, and I build working prototypes of the tooling the job actually needs.
+**Client Partner at Unity.** Five years growing enterprise accounts across Uber, Unity, and healthcare, currently managing an $11M/month book ($132M annualized). I sell and support ad tech, and I build working prototypes of the tooling the job actually needs.
 
 [**Portfolio**](https://daynalee.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/dayna-l66/) · [**Writing**](https://mielgua.substack.com/) · [**Email**](mailto:mielgua@gmail.com)
 
-`$120M book` · `116% quota attainment` · `95% client retention`
+`$11M/month book` · `116% quota attainment` · `95% client retention`
 
 ---
 
