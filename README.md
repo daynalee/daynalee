@@ -1,6 +1,6 @@
 # Dayna Lee
 
-**Client Partner at Unity.** Five years growing enterprise accounts across Uber, Unity, and healthcare, currently managing an $11M/month book ($132M annualized). I sell and support ad tech, and I build working prototypes of the tooling the job actually needs.
+Client Partner in ad tech, 5+ years growing clients and solving problems. I build real relationships with clients and teammates, so the work is both impactful and fun.
 
 [**Portfolio**](https://dayna.me) · [**LinkedIn**](https://www.linkedin.com/in/dayna-l66/) · [**Writing**](https://mielgua.substack.com/) · [**Email**](mailto:mielgua@gmail.com)
 
@@ -19,11 +19,3 @@ How I help advertisers scale while hitting ROAS and retention goals. Case studie
 My world and everything I want to do — an umbrella for the everyday apps I'm building. First up: True Price, a currency converter that shows what things actually cost when you travel.
 
 [**Open Dayna City**](https://daynalee.github.io/dayna-city/)
-
----
-
-## How I work
-
-I spend my week in the gap between what the data says and what a client needs to hear. The prototypes here come from the same instinct: most of the analytical work ahead of a client conversation is patterned, so it should be automated, and the judgment about what to do next is where the human belongs.
-
-**Working with:** TypeScript · React · Tailwind · Recharts · Vite · SQL · BigQuery
