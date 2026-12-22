@@ -15,16 +15,12 @@ How I help advertisers scale while hitting ROAS and retention goals. Case studie
 
 [**Open dayna.me**](https://dayna.me) · [Repo](https://github.com/daynalee/portfolio)
 
-[![Dayna Lee portfolio homepage](assets/portfolio.png)](https://dayna.me)
-
-<table>
-  <tr>
-    <td width="50%"><img src="assets/client-partner.png" alt="Client partner dashboard screenshot"></td>
-    <td width="50%"><img src="assets/partnerships.png" alt="Partnerships dashboard screenshot"></td>
-  </tr>
-</table>
-
 ### Dayna City
+
+<a href="https://daynalee.github.io/dayna-city/"><img src="assets/Dayna_City_primary_logo.png" alt="Dayna City logo" width="360"></a>
+
 My world and everything I want to do — an umbrella for the everyday apps I'm building. First up: True Price, a currency converter that shows what things actually cost when you travel.
 
 [**Open Dayna City**](https://daynalee.github.io/dayna-city/)
+
+<img src="assets/true-price-screenshot.png" alt="True Price app screenshot" width="320">
