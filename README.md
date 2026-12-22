@@ -15,6 +15,8 @@ How I help advertisers scale while hitting ROAS and retention goals. Case studie
 
 [**Open dayna.me**](https://dayna.me) · [Repo](https://github.com/daynalee/portfolio)
 
+<a href="https://dayna.me"><img src="assets/Screenshot_2026-12-22_at_7.17.25_AM.png" alt="Portfolio screenshot" width="720"></a>
+
 ### Dayna City
 
 <a href="https://daynalee.github.io/dayna-city/"><img src="assets/Dayna_City_primary_logo.png" alt="Dayna City logo" width="360"></a>
@@ -23,4 +25,10 @@ My world and everything I want to do — an umbrella for the everyday apps I'm b
 
 [**Open Dayna City**](https://daynalee.github.io/dayna-city/)
 
-<img src="assets/true-price-screenshot.png" alt="True Price app screenshot" width="320">
+<table>
+  <tr>
+    <td><img src="assets/true-price-screenshot.png" alt="True Price app screenshot 1" width="260"></td>
+    <td><img src="assets/v84appimage2.png" alt="True Price app screenshot 2" width="260"></td>
+    <td><img src="assets/v84appimage3.png" alt="True Price app screenshot 3" width="260"></td>
+  </tr>
+</table>
