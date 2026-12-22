@@ -21,7 +21,9 @@ How I help advertisers scale while hitting ROAS and retention goals. Case studie
 
 <a href="https://daynalee.github.io/dayna-city/"><img src="assets/Dayna_City_primary_logo.png" alt="Dayna City logo" width="360"></a>
 
-My world and everything I want to do — an umbrella for the everyday apps I'm building. First up: True Price, a currency converter that shows what things actually cost when you travel.
+My world and everything I want to do — an umbrella for the everyday apps I'm building.
+
+First up: True Price, a currency converter that shows what things actually cost when you travel.
 
 [**Open Dayna City**](https://daynalee.github.io/dayna-city/)
 
